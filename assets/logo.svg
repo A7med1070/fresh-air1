@@ -1,4 +1,4 @@
-<svg width="430" height="124" viewBox="0 0 430 124" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="الصقر لشراء مكيفات مستعملة بالرياض">
+<svg width="430" height="124" viewBox="0 0 430 124" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ط§ظ„طµظ‚ط± ظ„ط´ط±ط§ط، ظ…ظƒظٹظپط§طھ ظ…ط³طھط¹ظ…ظ„ط© ط¨ط§ظ„ط±ظٹط§ط¶">
   <defs>
     <linearGradient id="sqMark" x1="18" y1="14" x2="144" y2="103" gradientUnits="userSpaceOnUse">
       <stop stop-color="#84F8FF"/>
@@ -23,23 +23,8 @@
       <feDropShadow dx="0" dy="2" stdDeviation="1.1" flood-color="#001219" flood-opacity=".82"/>
       <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#21D8FF" flood-opacity=".14"/>
     </filter>
-    <style>
-      .wordmark{font-family:"Tajawal","Cairo","Segoe UI",Arial,sans-serif;font-weight:900;letter-spacing:0}
-      .tagline{font-family:"Tajawal","Cairo","Segoe UI",Arial,sans-serif;font-weight:800;letter-spacing:0}
-    </style>
+    <style>.wordmark{font-family:"Tajawal","Cairo","Segoe UI",Arial,sans-serif;font-weight:900;letter-spacing:0}.tagline{font-family:"Tajawal","Cairo","Segoe UI",Arial,sans-serif;font-weight:800;letter-spacing:0}</style>
   </defs>
-  <g filter="url(#sqGlow)">
-    <path d="M128 31c-30-12-67-7-101 18 28-3 50 4 68 20-25-2-51 5-77 23 42 2 79-6 105-25 12-9 20-20 24-35-6 2-12 2-19-1Z" fill="url(#sqWing)" opacity=".98"/>
-    <path d="M35 51c34 2 62 13 87 36" stroke="#F8FFFF" stroke-width="4" stroke-linecap="round" opacity=".82"/>
-    <path d="M105 35l27-18-9 29 24-12c-9 18-24 30-45 38 9-13 11-25 3-37Z" fill="url(#sqMark)"/>
-    <path d="M113 34l13-7-5 13 13-5" stroke="#082437" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity=".48"/>
-    <circle cx="118" cy="33" r="3.2" fill="#082437"/>
-    <path d="M22 93c31 4 64-1 94-16" stroke="url(#sqMark)" stroke-width="5" stroke-linecap="round" opacity=".82"/>
-  </g>
-  <g filter="url(#sqTextGlow)">
-    <text class="wordmark" x="398" y="54" direction="rtl" text-anchor="end" font-size="48" fill="url(#sqText)">الصقر</text>
-    <text class="tagline" x="398" y="82" direction="rtl" text-anchor="end" font-size="16" fill="#86F3FF">شراء مكيفات مستعملة بالرياض</text>
-    <path d="M214 98h98" stroke="#99E644" stroke-width="3.5" stroke-linecap="round"/>
-    <path d="M324 98h54" stroke="#2FE3F5" stroke-width="3.5" stroke-linecap="round"/>
-  </g>
+  <g filter="url(#sqGlow)"><path d="M128 31c-30-12-67-7-101 18 28-3 50 4 68 20-25-2-51 5-77 23 42 2 79-6 105-25 12-9 20-20 24-35-6 2-12 2-19-1Z" fill="url(#sqWing)" opacity=".98"/><path d="M35 51c34 2 62 13 87 36" stroke="#F8FFFF" stroke-width="4" stroke-linecap="round" opacity=".82"/><path d="M105 35l27-18-9 29 24-12c-9 18-24 30-45 38 9-13 11-25 3-37Z" fill="url(#sqMark)"/><path d="M113 34l13-7-5 13 13-5" stroke="#082437" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity=".48"/><circle cx="118" cy="33" r="3.2" fill="#082437"/><path d="M22 93c31 4 64-1 94-16" stroke="url(#sqMark)" stroke-width="5" stroke-linecap="round" opacity=".82"/></g>
+  <g filter="url(#sqTextGlow)"><text class="wordmark" x="398" y="54" direction="rtl" text-anchor="end" font-size="48" fill="url(#sqText)">ط§ظ„طµظ‚ط±</text><text class="tagline" x="398" y="82" direction="rtl" text-anchor="end" font-size="16" fill="#86F3FF">ط´ط±ط§ط، ظ…ظƒظٹظپط§طھ ظ…ط³طھط¹ظ…ظ„ط© ط¨ط§ظ„ط±ظٹط§ط¶</text><path d="M214 98h98" stroke="#99E644" stroke-width="3.5" stroke-linecap="round"/><path d="M324 98h54" stroke="#2FE3F5" stroke-width="3.5" stroke-linecap="round"/></g>
 </svg>
