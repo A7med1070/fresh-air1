@@ -123,7 +123,7 @@ function initShell() {
     </header>
     <div class="quick-contact" aria-label="تواصل سريع">
       <a class="whatsapp" href="https://wa.me/966556800314?text=${encodeURIComponent("أريد التواصل مع الصقر بخصوص شراء مكيفات مستعملة بالرياض")}" aria-label="واتساب">${svgIcon("whatsapp")}</a>
-      <a class="call-now" href="tel:+966579499226">اتصل الآن</a>
+      <a class="call-now" href="tel:0579499226">اتصل الآن</a>
     </div>
   `);
 
@@ -295,7 +295,7 @@ function initProductDetail() {
         <p class="lead">${product[1]} يشمل السعر المعاينة الفنية والتوصيل داخل الرياض حسب الحي، مع إمكانية الفك والتركيب بواسطة فريق الصقر.</p>
         <p class="price">${product[2]}</p>
         <div class="inline-actions">
-          <a class="btn primary" href="tel:+966579499226">${svgIcon("phone")} اتصل الآن</a>
+          <a class="btn primary" href="tel:0579499226">${svgIcon("phone")} اتصل الآن</a>
           <a class="btn ghost" href="contact.html">اطلب معاينة</a>
           <a class="btn" href="products.html">عودة للمكيفات</a>
         </div>
